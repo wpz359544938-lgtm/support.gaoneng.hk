@@ -8,7 +8,7 @@
    4) 加型号：复制一整行，改 label / yt 即可。
    ============================================================ */
 window.VIDEOS = [
-  { "label": "5 Rings",  "ratio": "9 / 16", "yt": "QV2XdZRKOv4" },
+  { "label": "5 Rings",  "ratio": "9 / 16", "yt": "ubPlKPZLvHw" },
   { "label": "8 Rings",  "ratio": "9 / 16", "yt": "QV2XdZRKOv4" },
   { "label": "11 Rings", "ratio": "9 / 16", "yt": "QV2XdZRKOv4" },
   { "label": "14 Rings", "ratio": "9 / 16", "yt": "QV2XdZRKOv4" }
